@@ -1,0 +1,67 @@
+{
+  "keyword_groups": {
+    "required_any": [
+      [
+        "LLM",
+        "large language model",
+        "foundation model",
+        "instruction-tuned model",
+        "transformer-based language model",
+        "generative AI",
+        "diffusion model",
+        "GAN"
+      ]
+    ],
+    "optional": {
+      "iot": [
+        "IoT",
+        "Internet of Things",
+        "edge device",
+        "edge computing",
+        "fog computing",
+        "TinyML",
+        "embedded AI",
+        "cyber-physical",
+        "sensor data"
+      ],
+      "blockchain": [
+        "blockchain",
+        "distributed ledger",
+        "DLT",
+        "ledger",
+        "smart contract",
+        "Ethereum",
+        "Hyperledger",
+        "consensus",
+        "provenance"
+      ],
+      "sec_priv": [
+        "security",
+        "privacy",
+        "access control",
+        "authentication",
+        "authorization",
+        "trust",
+        "data integrity",
+        "confidentiality",
+        "anonymity",
+        "differential privacy",
+        "privacy-preserving",
+        "secure aggregation"
+      ],
+      "wsn": [
+        "WSN",
+        "wireless sensor network",
+        "wireless sensor networks"
+      ]
+    }
+  },
+  "config": {
+    "min_optional_groups_match": 1,
+    "min_year": 2022,
+    "max_year": null,
+    "rows_per_page": 100,
+    "max_results": 1500,
+    "sleep": 0.12
+  }
+}
